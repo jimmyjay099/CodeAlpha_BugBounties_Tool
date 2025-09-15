@@ -1,0 +1,37 @@
+{
+  "xss": [],
+  "sql_injection": [],
+  "csrf": [],
+  "traversal": [],
+  "command_injection": [],
+  "deserialization": [],
+  "fuzzing": [],
+  "api_security": [],
+  "file_inclusion": [],
+  "social_engineering": [],
+  "outdated_libraries": [],
+  "docker_security": [],
+  "security_headers": [
+    {
+      "category": "security_headers",
+      "description": "Missing/invalid header: Content-Security-Policy",
+      "severity": "Medium"
+    },
+    {
+      "category": "security_headers",
+      "description": "Missing/invalid header: X-Frame-Options",
+      "severity": "Medium"
+    },
+    {
+      "category": "security_headers",
+      "description": "Missing/invalid header: X-Content-Type-Options",
+      "severity": "Medium"
+    },
+    {
+      "category": "security_headers",
+      "description": "Missing/invalid header: Strict-Transport-Security",
+      "severity": "Medium"
+    }
+  ],
+  "robots": []
+}

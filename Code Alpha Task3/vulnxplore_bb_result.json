@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "tool": "VulnXplore-BB",
+    "generated_at": "2025-09-15T07:53:46.005386Z",
+    "mode": "code",
+    "target": "C:\\Users\\zakri\\Desktop\\insecure"
+  },
+  "results": {
+    "code_findings": [
+      {
+        "file": "C:\\Users\\zakri\\Desktop\\insecure\\app.py",
+        "pattern_id": "eval_exec",
+        "description": "Use of eval/exec",
+        "lineno": 8,
+        "snippet": "eval (high risk)"
+      },
+      {
+        "file": "C:\\Users\\zakri\\Desktop\\insecure\\app.py",
+        "pattern_id": "eval_exec",
+        "description": "Use of eval/exec",
+        "lineno": 9,
+        "snippet": "eval(\"print('Hello from eval')\")"
+      },
+      {
+        "file": "C:\\Users\\zakri\\Desktop\\insecure\\app.py",
+        "pattern_id": "subprocess_shell",
+        "description": "subprocess with shell=True",
+        "lineno": 6,
+        "snippet": "subprocess.run(cmd, shell=True)"
+      },
+      {
+        "file": "C:\\Users\\zakri\\Desktop\\insecure\\app.py",
+        "pattern_id": "hardcoded_password",
+        "description": "Hardcoded password or secret",
+        "lineno": 2,
+        "snippet": "password = \"12345\"  # Hardcoded password (insecure)"
+      },
+      {
+        "file": "C:\\Users\\zakri\\Desktop\\insecure\\app.py",
+        "pattern_id": "http_insecure",
+        "description": "Plaintext HTTP URLs or credentials in code",
+        "lineno": 12,
+        "snippet": "http://insecure.example.com\")"
+      },
+      {
+        "file": "C:\\Users\\zakri\\Desktop\\insecure\\random_keygen.py",
+        "pattern_id": "insecure_random",
+        "description": "Use of insecure random (random.random for security)",
+        "lineno": 4,
+        "snippet": "random.randint(0, 9)) for _ in range(6)])"
+      }
+    ],
+    "web_findings": []
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "sql_injection": [
+    {
+      "category": "sql_injection",
+      "description": "Time-based SQLi on ref",
+      "severity": "High"
+    },
+    {
+      "category": "sql_injection",
+      "description": "Time-based SQLi on tab",
+      "severity": "High"
+    }
+  ],
+  "xss": [],
+  "csrf": [],
+  "traversal": [],
+  "command_injection": [],
+  "deserialization": [],
+  "fuzzing": [],
+  "api_security": [],
+  "file_inclusion": [],
+  "social_engineering": [],
+  "outdated_libraries": [],
+  "docker_security": [],
+  "security_headers": [],
+  "robots": [
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /*/plugins/*",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /?*next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /a/bz?",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /ajax/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /album.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /checkpoint/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /contact_importer/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /dialog/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /fbml/ajax/dialog/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /feeds/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /file_download.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /job_application/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /l.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /login.php*&next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /login.php/?next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /login.php?next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /login/*&next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /login/?next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /login/device-based/regular/login/*&next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /login/device-based/regular/login/?next=",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /moments_app/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /p.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /photos.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /plugins/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /share.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /share/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /sharer.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /sharer/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /tr/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /tr?",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /ufi/reaction/profile/browser/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /x/oauth/",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /map_tile.php",
+      "severity": "Low"
+    },
+    {
+      "category": "robots",
+      "description": "Disallowed path in robots.txt: /static_map.php",
+      "severity": "Low"
+    }
+  ]
+}

